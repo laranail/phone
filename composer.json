@@ -53,7 +53,7 @@
         "laravel/pint": "^1.30",
         "orchestra/testbench": "^11.0",
         "pestphp/pest": "^5.1",
-        "rector/rector": "^2.5.8"
+        "rector/rector": "^2.8"
     },
     "suggest": {
         "ext-intl": "Localised country names via Locale::getDisplayRegion(). This package does not resolve country names itself \u2014 it deals in ISO codes \u2014 so this only matters for calling code that does.",
