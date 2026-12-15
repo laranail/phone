@@ -44,7 +44,7 @@
         "illuminate/routing": "^13.0",
         "illuminate/support": "^13.0",
         "illuminate/validation": "^13.0",
-        "laravel/framework": "^13.0",
+        "laravel/framework": "^13.46",
         "laranail/package-tools": "^0.1.10"
     },
     "require-dev": {
