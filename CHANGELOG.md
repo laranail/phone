@@ -115,6 +115,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Fixed
 
+- The README sent vulnerability reports to `opensource@simtabi.com`, the community inbox. It now names
+  `security@simtabi.com`, the dedicated disclosure address.
 - `MaskGenerator::placeholder()` was not memoised while `national()` and `international()` were, so
   every call re-read a region's metadata. Building a table for all 245 regions cost 210 ms on a pass
   where the masks themselves were already cached and free; it is now 2.7 ms.
